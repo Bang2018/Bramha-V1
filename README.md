@@ -78,6 +78,42 @@ By leveraging Bramha's capabilities, organizations can gain a deeper understandi
 2.	Underinvestment in Fossil Fuels: Insufficient investments in fossil fuel production may result in energy scarcity and increased reliance on less stable producers
 3.	 Energy Infrastructure Constraints: Limited infrastructure for renewable energy could hinder the transition away from fossil fuels, prolonging dependence on traditional energy sources
 
+# Query: Can Mamata Banerjee win in 2026? Critically analyse and check the validity of the Exit Poll 2026 in WB.
+
+Here are ten potential factors that could influence the outcome of the 2026 West Bengal Assembly election:
+# Strengths:
+- Strong organizational structure and deep roots in West Bengal politics
+- Successful implementation of welfare programs and policies
+- Popularity among women and minority voters
+- Effective use of local leaders and strongmen to maintain control in certain areas
+
+# Weaknesses:
+- Allegations of corruption and misuse of power by party members and administrative officials
+- Association with controversial figures, such as Shik Shajahan and JCB, who have been accused of serious crimes
+- Dependence on celebrity candidates and local strongmen for electoral success
+- Perception of authoritarianism and lack of transparency in governance
+
+# Opportunities:
+- Fragmented opposition, particularly the weakened Left and Congress parties
+- Potential to attract nationalist Muslim voters through strategic alliances or appeals
+- Opportunity to address corruption and misuse of power within the party to improve public image
+- Possibility of expanding support beyond traditional strongholds in West Bengal
+
+# Threats:
+- Growing presence and influence of the BJP, particularly through polarizing campaign strategies
+- Rising public discontent with the TMC's handling of law and order issues
+- Potential erosion of support among women and minority voters due to association with controversial figures
+- Increased scrutiny and accountability from central authorities investigating party leaders and officials for corruption and other crimes.
+
+
+<img width="1201" height="516" alt="image" src="https://github.com/user-attachments/assets/52c84a86-0b5d-4d00-949a-0042861ea99e" />
+
+
+<img width="1916" height="881" alt="image" src="https://github.com/user-attachments/assets/8514d7ce-95fe-4aa7-b533-b66644cd7567" />
+
+
+
+
 Capable of dealing with 1 million Agents. Just pass a query and get the analysis. Generate a customized report as per your requirements. The above analysis is based on the search of 50+ sites. You can also include relevant documents through Adaptive RAG. 😊
 
 
